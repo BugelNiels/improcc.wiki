@@ -1,1 +1,3 @@
-Welcome to the improc-2022 wiki!
+Welcome to the improcC wiki!
+
+Here you can find the documentation of the framework.
