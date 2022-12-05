@@ -680,10 +680,10 @@ RgbImage copyRgbImage(RgbImage image);
 - `image` -- The image to copy.
 
 
-#### ``
+#### `allocateRgbImageGrid`
 
 ```c
-
+RgbImage allocateRgbImageGrid(int minX, int maxX, int minY, int maxY, int minValue, int maxValue);
 ```
 
 
@@ -1106,10 +1106,10 @@ ComplexImage copyComplexImage(ComplexImage image);
 - `image` -- The image to copy.
 
 
-#### ``
+#### `allocateComplexImageGrid`
 
 ```c
-
+ComplexImage allocateComplexImageGrid(int minX, int maxX, int minY, int maxY);
 ```
 
 
@@ -1441,10 +1441,10 @@ DoubleImage copyDoubleImage(DoubleImage image);
 - `image` -- The image to copy.
 
 
-#### ``
+#### `allocateDoubleImageGrid`
 
 ```c
-
+DoubleImage allocateDoubleImageGrid(int minX, int maxX, int minY, int maxY, double minValue, double maxValue);
 ```
 
 
