@@ -106,6 +106,34 @@ ImageDomain getIntImageDomain(IntImage image);
 - `image` -- The image from which to retrieve the domain.
 
 
+#### `isInDomain`
+
+```c
+int isInDomain(ImageDomain domain, int x, int y);
+```
+
+
+> Checks whether the provided (x,y) coordinates are in the provided domain.
+
+- `domain` -- The domain of the image.
+- `x` -- The x coordinate of the pixel to check.
+- `y` -- The y coordinate of the pixel to check.
+
+
+#### `isInDomainI`
+
+```c
+int isInDomainI(ImageDomain domain, int x, int y);
+```
+
+
+> Checks whether the provided (x,y) coordinates are in the provided domain without taking into consideration theimage domain. This means that the x and y should fall within the range [0..width) and [0..height) respectively.
+
+- `domain` -- The domain of the image.
+- `x` -- The x coordinate of the pixel to check.
+- `y` -- The y coordinate of the pixel to check.
+
+
 #### `getImageDomainValues`
 
 ```c
