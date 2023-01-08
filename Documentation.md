@@ -307,7 +307,7 @@ void displayIntImage(IntImage image, const char *windowTitle);
 ```
 
 
-> Opens a window that allows the user to view the image. Note that this uses OpenGL which in turn allocatesmemory that cannot be freed. If you want to check for memory leaks, make sure that you do not run any image displays.
+> Opens a window that allows the user to view the image. Note that this uses OpenGL which in turn allocatesmemory that cannot be freed. If you want to check for memory leaks, make sure that you do not run any image displays.Only prints a warning if the NOVIEW flag is enabled.
 
 - `image` -- The image to view
 - `windowTitle` -- The title of the window.
@@ -904,7 +904,7 @@ void displayRgbImage(RgbImage image, const char *windowTitle);
 ```
 
 
-> Opens a window that allows the user to view the image. Note that this uses OpenGL which in turn allocatesmemory that cannot be freed. If you want to check for memory leaks, make sure that you do not run any image displays.
+> Opens a window that allows the user to view the image. Note that this uses OpenGL which in turn allocatesmemory that cannot be freed. If you want to check for memory leaks, make sure that you do not run any image displays.Only prints a warning if the NOVIEW flag is enabled.
 
 - `image` -- The image to view.
 - `windowTitle` -- The title of the window.
@@ -1314,7 +1314,7 @@ void displayComplexImage(ComplexImage image, const char *windowTitle);
 ```
 
 
-> Opens a window that allows the user to view the image. Note that this uses OpenGL which in turn allocatesmemory that cannot be freed. If you want to check for memory leaks, make sure that you do not run any image displays.Only the real values of the complex image are displayed.
+> Opens a window that allows the user to view the image. Note that this uses OpenGL which in turn allocatesmemory that cannot be freed. If you want to check for memory leaks, make sure that you do not run any image displays.Only the real values of the complex image are displayed. Only prints a warning if the NOVIEW flag is enabled.
 
 - `image` -- The image to view.
 - `windowTitle` -- The title of the window.
