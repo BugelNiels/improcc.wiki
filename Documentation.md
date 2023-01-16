@@ -538,6 +538,34 @@ void flipIntImageVertical(IntImage *image);
 - `image` -- The image to flip.
 
 
+#### `dilateIntImageRect`
+
+```c
+IntImage dilateIntImageRect(IntImage image, int kw, int kh);
+```
+
+
+> Perform a grayscale dilation on the input image. The structuring element (kernel) that will be used will be arectangle of width `kw` and height `kh`.
+
+- `image` -- The image that the dilation or erosion will be applied on.
+- `kw` -- The width of the rectangular structuring element (kernel)
+- `kh` -- The heigth of the rectangular structuring element (kernel)
+
+
+#### `erodeIntImageRect`
+
+```c
+IntImage erodeIntImageRect(IntImage image, int kw, int kh);
+```
+
+
+> Perform a grayscale erosion on the input image. The structuring element (kernel) that will be used will be arectangle of width `kw` and height `kh`.
+
+- `image` -- The image that the dilation or erosion will be applied on.
+- `kw` -- The width of the rectangular structuring element (kernel)
+- `kh` -- The heigth of the rectangular structuring element (kernel)
+
+
 #### `createHistogram`
 
 ```c
@@ -1703,32 +1731,4 @@ IntImage double2IntImg(DoubleImage image);
 > Produces a new IntImage from the provided DoubleImage.
 
 - `image` -- The DoubleImage to convert.
-
-
-#### `dilateIntImageRect`
-
-```c
-IntImage dilateIntImageRect(IntImage image, int kw, int kh);
-```
-
-
-> Perform a grayscale dilation on the input image. The structuring element (kernel) that will be used will be arectangle of width `kw` and height `kh`.
-
-- `image` -- The image that the dilation or erosion will be applied on.
-- `kw` -- The width of the rectangular structuring element (kernel)
-- `kh` -- The heigth of the rectangular structuring element (kernel)
-
-
-#### `erodeIntImageRect`
-
-```c
-IntImage erodeIntImageRect(IntImage image, int kw, int kh);
-```
-
-
-> Perform a grayscale erosion on the input image. The structuring element (kernel) that will be used will be arectangle of width `kw` and height `kh`.
-
-- `image` -- The image that the dilation or erosion will be applied on.
-- `kw` -- The width of the rectangular structuring element (kernel)
-- `kh` -- The heigth of the rectangular structuring element (kernel)
 
